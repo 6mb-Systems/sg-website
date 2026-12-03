@@ -229,7 +229,7 @@ const nextConfig: NextConfig = {
       },
       {
         source: "/SG%20Forms/SG-Direct-Debit-Agreement-2021.pdf",
-        destination: "/SG%20Forms/Direct-Debit-Agreement-November-2026.pdf",
+        destination: "/SG%20Forms/Direct-Debit-Agreement-December-2026.pdf",
         permanent: true,
       },
       {
@@ -237,12 +237,19 @@ const nextConfig: NextConfig = {
         // version (legal correction). Old link is embedded in the engagement
         // form, so keep it working.
         source: "/SG%20Forms/Direct-Debit-Agreement-July-2026.pdf",
-        destination: "/SG%20Forms/Direct-Debit-Agreement-November-2026.pdf",
+        destination: "/SG%20Forms/Direct-Debit-Agreement-December-2026.pdf",
+        permanent: true,
+      },
+      {
+        // November 2026 Direct Debit Agreement superseded by December 2026
+        // version. Keep the old link working for anything that embedded it.
+        source: "/SG%20Forms/Direct-Debit-Agreement-November-2026.pdf",
+        destination: "/SG%20Forms/Direct-Debit-Agreement-December-2026.pdf",
         permanent: true,
       },
       {
         source: "/PDF/Direct-Debit-Agreement-July-2026.pdf",
-        destination: "/SG%20Forms/Direct-Debit-Agreement-November-2026.pdf",
+        destination: "/SG%20Forms/Direct-Debit-Agreement-December-2026.pdf",
         permanent: true,
       },
       {
@@ -253,7 +260,7 @@ const nextConfig: NextConfig = {
       {
         source:
           "/PDF/SG%20Direct%20Debit%20Authority%20Service%20Agreement%20-%202021.pdf",
-        destination: "/SG%20Forms/Direct-Debit-Agreement-November-2026.pdf",
+        destination: "/SG%20Forms/Direct-Debit-Agreement-December-2026.pdf",
         permanent: true,
       },
       {

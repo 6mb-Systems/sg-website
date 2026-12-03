@@ -57,13 +57,13 @@
     "postcss-selector-parser": "6.1.5",
     "prismjs": "^1.30.0",
     "sharp": "0.35.5",
-    "tar": "7.5.22",
+    "tar": "8.1.0",
     "undici": "7.30.2",
     "picomatch": "4.0.7",
     "uuid": "14.0.0",
     "valibot": "1.4.2",
     "vite": "7.3.7",
-    "ws": "8.21.0",
+    "ws": "8.23.1",
     "@eslint/config-array": {
       "minimatch": "11.0.9"
     },

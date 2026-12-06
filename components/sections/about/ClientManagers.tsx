@@ -64,6 +64,11 @@ export function ClientManagers() {
                   <p className="mt-1 text-center text-sm text-brand-orange">
                     {member.role}
                   </p>
+                  {member.subtitle && (
+                    <p className="text-center text-sm text-brand-orange">
+                      {member.subtitle}
+                    </p>
+                  )}
                   <button
                     type="button"
                     onClick={() =>

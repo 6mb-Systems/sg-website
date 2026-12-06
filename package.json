@@ -44,7 +44,7 @@
     "browserslist": "4.28.7",
     "adm-zip": "0.6.1",
     "brace-expansion": "5.0.13",
-    "dompurify": "3.4.18",
+    "dompurify": "3.5.1",
     "esbuild": "0.28.1",
     "form-data": "4.0.6",
     "glob": "^10.5.0",
@@ -65,7 +65,7 @@
     "vite": "7.3.7",
     "ws": "8.23.1",
     "@eslint/config-array": {
-      "minimatch": "11.0.9"
+      "minimatch": "11.0.10"
     },
     "@humanfs/node": "0.16.8",
     "smol-toml": "1.9.0",
@@ -74,7 +74,7 @@
     "@vercel/frameworks": {
       "js-yaml": "3.15.2"
     },
-    "minimatch": "11.0.9",
+    "minimatch": "11.0.10",
     "braces": "github:micromatch/braces#1f2672b3e606eaad4388b00114a2656a735941e7",
     "uri-js": "npm:uri-js-replace@1.0.1"
   },

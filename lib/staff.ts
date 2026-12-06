@@ -1,6 +1,7 @@
 export interface StaffMember {
   name: string;
   role: string;
+  subtitle?: string;
   image: string;
   shortIntro?: string;
   fullBio: string[];
@@ -83,6 +84,7 @@ export const clientServiceTeam: StaffMember[] = [
   {
     name: "Jenna-lee Thiele",
     role: "Client Service Partner",
+    subtitle: "Tax Agent",
     image: "/profile_jenna.jpg",
     fullBio: [
       "Jenna has completed a Bachelor of Commerce (Accounting and Finance) at Flinders University. She is a Chartered Accountant (CA), completed her Professional Certificate in Self-Managed Super Funds, is RG146 qualified and is an SMSF Specialist Advisor (SSA).",
@@ -93,6 +95,7 @@ export const clientServiceTeam: StaffMember[] = [
   {
     name: "Victoria Kogan",
     role: "Client Service Partner",
+    subtitle: "Tax Agent",
     image: "/profile_victoria.jpg",
     fullBio: [
       "Victoria is an experienced CA SMSF specialist who has a deep passion for the Superannuation Industry and providing her clients with expert SMSF guidance.",
@@ -104,6 +107,7 @@ export const clientServiceTeam: StaffMember[] = [
   {
     name: "Cissy Liu",
     role: "Client Service Partner",
+    subtitle: "Tax Agent",
     image: "/profile_cissy.jpg",
     fullBio: [
       "Cissy is an experienced SMSF specialist who has been dedicated to exceptional client support since she commenced in the industry in 2013.",
@@ -124,6 +128,7 @@ export const clientServiceTeam: StaffMember[] = [
   {
     name: "Nicholas Anglim",
     role: "Senior Client Manager",
+    subtitle: "Tax Agent",
     image: "/profile_nicholas.jpg",
     fullBio: [
       "Nicholas has been in the accounting industry since 2010 and worked for nearly six years in a Big Four accounting practice before joining SuperGuardian. As a senior client manager Nicholas' skill set and knowledge is diverse and covers all aspects of accounting, tax and compliance.",
@@ -154,9 +159,9 @@ export const clientServiceTeam: StaffMember[] = [
     role: "Client Manager",
     image: "/profile_Alyssa.jpg",
     fullBio: [
-      "Alyssa has been specialising in SMSF since 2013. Prior to joining SuperGuardian, she gained valuable experience as an external auditor across diverse industries and as an accountant in the insurance sector. These experiences shaped her ability to navigate complex challenges.",
-      "At SuperGuardian, Alyssa has held a variety of roles and developed extensive experience in leading teams, technical and training matters, operations management, and client service. She holds a Bachelor of Science in Accountancy, is an Associate Member of CPA Australia, and is an SMSF Specialist Advisor (SSA).",
-      "Alyssa is committed to delivering high quality level of service by providing exceptional support to the business and clients.",
+      "Alyssa is an SMSF specialist with experience across client service, client onboarding, team leadership, technical training and development, and operational management. Having worked in the SMSF sector since 2013, she brings broad industry knowledge and practical expertise to supporting clients and delivering effective business outcomes.",
+      "Prior to joining SuperGuardian, Alyssa gained valuable experience as an external auditor across a diverse range of industries and as an accountant within the insurance sector. This background provided a strong technical foundation, keen attention to detail, and a practical approach to problem-solving.",
+      "Alyssa holds a Bachelor of Science in Accountancy and is a CPA and an SMSF Specialist Advisor (SSA). She is committed to delivering a high standard of service and takes pride in providing practical support, technical expertise, and solutions that contribute to positive outcomes for both clients and the business.",
     ],
   },
   {

@@ -64,11 +64,14 @@ export function ClientManagers() {
                   <p className="mt-1 text-center text-sm text-brand-orange">
                     {member.role}
                   </p>
-                  {member.subtitle && (
-                    <p className="text-center text-sm text-brand-orange">
-                      {member.subtitle}
+                  {member.subtitles?.map((subtitle) => (
+                    <p
+                      key={subtitle}
+                      className="text-center text-sm text-brand-orange"
+                    >
+                      {subtitle}
                     </p>
-                  )}
+                  ))}
                   <button
                     type="button"
                     onClick={() =>

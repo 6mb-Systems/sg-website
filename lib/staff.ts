@@ -1,7 +1,7 @@
 export interface StaffMember {
   name: string;
   role: string;
-  subtitle?: string;
+  subtitles?: string[];
   image: string;
   shortIntro?: string;
   fullBio: string[];
@@ -35,6 +35,7 @@ export const leadershipTeam: StaffMember[] = [
   {
     name: "Joshua Williams",
     role: "Chief Executive Officer",
+    subtitles: ["Responsible Manager"],
     image: "/profile_josh.jpg",
     shortIntro:
       "Josh has been with SuperGuardian since 2011 and is Chief Executive Officer. A respected leader within the SMSF community.",
@@ -58,13 +59,14 @@ export const leadershipTeam: StaffMember[] = [
   {
     name: "Emma Magee",
     role: "Associate Director - Risk and Compliance",
+    subtitles: ["Responsible Manager"],
     image: "/profile_emma.jpg",
     shortIntro:
-      "Emma has been with SuperGuardian since 2007 and is Associate Director - Operations and Compliance. A specialist in governance, risk and team leadership.",
+      "Emma has been with SuperGuardian since 2007, bringing extensive experience in business operations, governance, risk management and team leadership. Emma also serves as a Responsible Manager under SuperGuardian's AFSL, contributing to the oversight of the company's licensed activities and compliance obligations.",
     fullBio: [
-      "In her current leadership position, she oversees compliance and risk, while also driving service efficiency and continuous improvement. With a strong focus on business improvement, Emma works closely with our team to enhance the client experience and deliver high-quality outcomes.",
-      "Her extensive experience across the business gives her a unique perspective on client needs, and she remains dedicated to upholding the highest standards of support and service.",
-      "Emma has completed the ICFS Specialist SMSF course and also leads the company's HR initiatives, supporting the growth and development of the team.",
+      "In her leadership role, Emma oversees risk and compliance, drives operational efficiency and leads business improvement initiatives. She works closely with teams across the business to strengthen processes, enhance the client experience and ensure the delivery of high-quality outcomes.",
+      "Having worked across various areas of the business, Emma brings a deep understanding of SuperGuardian's operations, services and client needs. She is committed to maintaining strong governance standards while supporting the continued growth and development of the business and its people.",
+      "Emma has completed the ICFS Specialist SMSF course and also leads the company's HR initiatives, with a focus on building capability, supporting employee development and fostering a strong team culture.",
     ],
   },
   {
@@ -84,7 +86,7 @@ export const clientServiceTeam: StaffMember[] = [
   {
     name: "Jenna-lee Thiele",
     role: "Client Service Partner",
-    subtitle: "Tax Agent",
+    subtitles: ["Tax Agent"],
     image: "/profile_jenna.jpg",
     fullBio: [
       "Jenna has completed a Bachelor of Commerce (Accounting and Finance) at Flinders University. She is a Chartered Accountant (CA), completed her Professional Certificate in Self-Managed Super Funds, is RG146 qualified and is an SMSF Specialist Advisor (SSA).",
@@ -95,7 +97,7 @@ export const clientServiceTeam: StaffMember[] = [
   {
     name: "Victoria Kogan",
     role: "Client Service Partner",
-    subtitle: "Tax Agent",
+    subtitles: ["Tax Agent"],
     image: "/profile_victoria.jpg",
     fullBio: [
       "Victoria is an experienced CA SMSF specialist who has a deep passion for the Superannuation Industry and providing her clients with expert SMSF guidance.",
@@ -107,7 +109,7 @@ export const clientServiceTeam: StaffMember[] = [
   {
     name: "Cissy Liu",
     role: "Client Service Partner",
-    subtitle: "Tax Agent",
+    subtitles: ["Tax Agent"],
     image: "/profile_cissy.jpg",
     fullBio: [
       "Cissy is an experienced SMSF specialist who has been dedicated to exceptional client support since she commenced in the industry in 2013.",
@@ -128,11 +130,11 @@ export const clientServiceTeam: StaffMember[] = [
   {
     name: "Nicholas Anglim",
     role: "Senior Client Manager",
-    subtitle: "Tax Agent",
+    subtitles: ["Responsible Manager | Tax Agent"],
     image: "/profile_nicholas.jpg",
     fullBio: [
-      "Nicholas has been in the accounting industry since 2010 and worked for nearly six years in a Big Four accounting practice before joining SuperGuardian. As a senior client manager Nicholas' skill set and knowledge is diverse and covers all aspects of accounting, tax and compliance.",
-      "Nicholas focuses on delivering exceptional support and service to his clients. He has completed a Bachelor of Commerce and Bachelor of Arts at Deakin University. He is a Chartered Accountant (CA) and a SMSF Specialist Advisor (SSA).",
+      "Nicholas has been in the accounting industry since 2010 and worked for nearly six years in a Big Four accounting practice before joining SuperGuardian. As a Responsible Manager (ASIC), Registered Tax Agent (TPB) and Senior Client Manager Nicholas' skill set and knowledge is diverse and covers all aspects of accounting, tax, and compliance.",
+      "Nicholas focuses on delivering exceptional support and service to his clients. He has completed a Bachelor of Commerce and Bachelor of Arts at Deakin University. He is also a Chartered Accountant (CA) and a SMSF Specialist Advisor (SSA).",
     ],
   },
   {

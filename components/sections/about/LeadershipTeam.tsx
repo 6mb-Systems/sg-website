@@ -47,7 +47,20 @@ export function LeadershipTeam() {
                   <p className="mt-1 text-center text-sm text-brand-orange">
                     {member.role}
                   </p>
-                  <p className="mt-3 text-center text-sm text-gray-600 leading-relaxed line-clamp-3">
+                  {member.subtitles?.map((subtitle) => (
+                    <p
+                      key={subtitle}
+                      className="text-center text-sm text-brand-orange"
+                    >
+                      {subtitle}
+                    </p>
+                  ))}
+                  <p
+                    className={cn(
+                      "mt-3 text-center text-sm text-gray-600 leading-relaxed",
+                      !isExpanded && "line-clamp-3"
+                    )}
+                  >
                     {member.shortIntro}
                   </p>
                   <button

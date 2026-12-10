@@ -190,6 +190,9 @@ const nextConfig: NextConfig = {
   async redirects() {
     return [
       {
+        // Client Service Guide is offline (Dec 2026) pending review of the
+        // booklet. Re-upload it to public/pdfs/Client-Service-Guide.pdf and
+        // this legacy link works again.
         source: "/blog-pdfs/Client-Service-Guide.pdf",
         destination: "/pdfs/Client-Service-Guide.pdf",
         permanent: true,
@@ -250,6 +253,26 @@ const nextConfig: NextConfig = {
       {
         source: "/PDF/Direct-Debit-Agreement-July-2026.pdf",
         destination: "/SG%20Forms/Direct-Debit-Agreement-December-2026.pdf",
+        permanent: true,
+      },
+      {
+        // July 2026 Privacy Policy superseded by December 2026 version. The
+        // old links are embedded in the online application, so keep them
+        // working.
+        source: "/SG%20Forms/Privacy-Policy-July-2026.pdf",
+        destination: "/SG%20Forms/Privacy-Policy-December-2026.pdf",
+        permanent: true,
+      },
+      {
+        source: "/PDF/Privacy%20Policy%20-%20July%202026.pdf",
+        destination:
+          "/PDF/Privacy%20Policy%20-%20SuperGuardian%20-%20December%202026.pdf",
+        permanent: true,
+      },
+      {
+        source: "/PDF/Privacy%20Policy%20-%20April%202026.pdf",
+        destination:
+          "/PDF/Privacy%20Policy%20-%20SuperGuardian%20-%20December%202026.pdf",
         permanent: true,
       },
       {

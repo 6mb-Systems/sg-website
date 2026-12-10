@@ -35,7 +35,7 @@ export const metadata: Metadata = {
     template: "%s | SuperGuardian",
   },
   description:
-    "SuperGuardian is an independently owned Chartered Accounting firm and specialist self-managed super fund (SMSF) Administrator, established in 2002",
+    "SuperGuardian is a specialist self-managed super fund (SMSF) Administrator founded in 2002",
   keywords: [
     "SMSF",
     "self-managed super fund",

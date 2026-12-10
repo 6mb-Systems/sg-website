@@ -33,14 +33,13 @@ export function AboutIntro() {
             </FadeIn>
             <FadeIn direction="up" delay={0.1}>
               <p className="mt-6 text-lg font-medium text-gray-900">
-                SuperGuardian is a privately owned Chartered Accounting firm and
-                specialist SMSF administrator, with more than 24 years of
-                experience and administering more than 3,300 SMSFs.
+                SuperGuardian is a specialist SMSF administrator, with more than
+                24 years of experience and administering more than 3,300 SMSFs.
               </p>
             </FadeIn>
             <FadeIn direction="up" delay={0.2}>
               <p className="mt-4 text-gray-600">
-                As a Chartered Accounting firm and registered tax agent, we have strict controls, policies, and procedures in place to ensure we provide a high-quality service to our clients. The only components of our service we outsource are audit, actuary, and specific documentation functions. We have always believed in audit independence and have appointed external auditors.
+                As a registered tax agent, we have strict controls, policies, and procedures in place to ensure we provide a high-quality service to our clients. The only components of our service we outsource are audit, actuary, and specific documentation functions. We have always believed in audit independence and have appointed external auditors.
               </p>
             </FadeIn>
             <FadeIn direction="up" delay={0.3}>
@@ -97,7 +96,7 @@ export function AboutIntro() {
           <FadeIn direction="left" delay={0.2}>
             <div className="relative aspect-[4/3] overflow-hidden rounded-xl shadow-lg">
               <Image 
-                src="/About SuperGuardian.jpg" 
+                src="/About-SuperGuardian-Team.jpg"
                 alt="SuperGuardian team at reception" 
                 fill
                 className="object-cover"

@@ -12,16 +12,6 @@ const associations = [
       "Through this partnership we stay connected to the latest regulatory and technical developments, helping us deliver advice and administration that meets the highest industry standards for trustees, advisers and accountants.",
     ],
   },
-  {
-    name: "Chartered Accountants Australia & New Zealand (CA ANZ)",
-    logo: "/partner_logo_CA.png",
-    url: "https://www.charteredaccountantsanz.com/",
-    type: "Professional Body | Corporate Sponsor",
-    description: [
-      "Chartered Accountants Australia and New Zealand are the peak professional accounting body, representing over 140,000 Chartered Accountants across Australia, New Zealand, and internationally. CA ANZ focuses on professional education, advocacy, and leadership in the finance profession.",
-      "Our SMSF experts hold advanced SMSF specialist recognition and, where applicable, CA ANZ specialist pathways, reflecting our commitment to the highest standards of technical excellence.",
-    ],
-  },
 ];
 
 export function IndustryAssociations() {
@@ -39,7 +29,7 @@ export function IndustryAssociations() {
           </div>
         </FadeIn>
 
-        <div className="mt-12 grid grid-cols-1 gap-6 md:grid-cols-2">
+        <div className="mx-auto mt-12 grid max-w-2xl grid-cols-1 gap-6">
           {associations.map((assoc, index) => (
             <FadeIn key={assoc.name} direction="up" delay={index * 0.1} className="h-full">
               <a

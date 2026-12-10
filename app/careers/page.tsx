@@ -180,9 +180,9 @@ export default function CareersPage() {
                   Why work with us?
                 </h2>
                 <p className="text-gray-600 leading-relaxed">
-                  SuperGuardian is an independently owned Chartered Accounting firm and specialist
-                  self-managed super fund (SMSF) Administrator. Established in 2002,
-                  we provide a premium service to Accountants, Financial Advisers and Trustees.
+                  SuperGuardian is a specialist self-managed super fund (SMSF) Administrator,
+                  delivering premium administration services to Accountants, Financial Advisers
+                  and Trustees, with a focus on personalised support, expertise and quality service.
                 </p>
                 <p className="mt-4 text-gray-600 leading-relaxed">
                   We are always on the lookout for talented, motivated individuals to join our team in

@@ -33,7 +33,7 @@ const staticPages: Array<SearchResult & { keywords: string[] }> = [
     keywords: [
       "smsf", "administration", "superguardian", "home",
       "self managed super fund", "self-managed superannuation", "specialist",
-      "superannuation", "chartered accounting",
+      "superannuation",
     ],
   },
   {
@@ -256,7 +256,7 @@ const staticPages: Array<SearchResult & { keywords: string[] }> = [
   },
   {
     title: "Privacy Policy",
-    href: "/PDF/Privacy Policy - July 2026.pdf",
+    href: "/PDF/Privacy Policy - SuperGuardian - December 2026.pdf",
     excerpt:
       "Read SuperGuardian's Privacy Policy outlining how we collect, use, store and protect your personal information.",
     type: "Page",

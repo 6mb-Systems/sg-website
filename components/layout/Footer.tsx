@@ -184,7 +184,7 @@ export function Footer() {
               <p>AFSL {siteConfig.afsl} | ABN {siteConfig.abn} | TAN {siteConfig.tan}</p>
               <div className="flex flex-wrap items-center justify-center gap-x-2">
                 <Link
-                  href="/PDF/Privacy Policy - July 2026.pdf"
+                  href="/PDF/Privacy Policy - SuperGuardian - December 2026.pdf"
                   className="hover:text-brand-orange transition-colors"
                   target="_blank"
                   rel="noopener noreferrer"
@@ -195,11 +195,8 @@ export function Footer() {
                 <p>© {new Date().getFullYear()} SuperGuardian Pty Ltd. All rights reserved.</p>
               </div>
             </div>
-            {/* Row 2: Liability (left), Website designed by (right) */}
-            <div className="flex flex-col items-center justify-between gap-2 md:flex-row md:items-center">
-              <span>
-                Liability limited by a scheme approved under Professional Standards Legislation
-              </span>
+            {/* Row 2: Website designed by (right) */}
+            <div className="flex flex-col items-center gap-2 md:flex-row md:justify-end">
               <p>Website designed by 6mb Systems</p>
             </div>
           </div>

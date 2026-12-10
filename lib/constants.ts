@@ -3,7 +3,7 @@ import { educationHubHref } from "@/lib/education-hub-tab";
 export const siteConfig = {
   name: "SuperGuardian",
   description:
-    "SuperGuardian is an independently owned Chartered Accounting firm and specialist self-managed super fund (SMSF) Administrator, established in 2002",
+    "SuperGuardian is a specialist self-managed super fund (SMSF) Administrator founded in 2002",
   url: "https://www.superguardian.com.au",
   phone: "1300 787 576",
   email: "info@superguardian.com.au",

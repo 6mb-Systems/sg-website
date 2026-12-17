@@ -276,8 +276,20 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       {
-        source: "/SG Forms/Financial-Services-Guide.pdf",
-        destination: "/SG Forms/Financial-Services-Guide-July-2026.pdf",
+        // July 2026 FSG superseded by December 2026 version. The old links
+        // are embedded in the online application, so keep them working.
+        source: "/SG%20Forms/Financial-Services-Guide.pdf",
+        destination: "/SG%20Forms/Financial-Services-Guide-December-2026.pdf",
+        permanent: true,
+      },
+      {
+        source: "/SG%20Forms/Financial-Services-Guide-July-2026.pdf",
+        destination: "/SG%20Forms/Financial-Services-Guide-December-2026.pdf",
+        permanent: true,
+      },
+      {
+        source: "/PDF/Financial-Services-Guide-July-2026.pdf",
+        destination: "/SG%20Forms/Financial-Services-Guide-December-2026.pdf",
         permanent: true,
       },
       {

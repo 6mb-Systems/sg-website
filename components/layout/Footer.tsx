@@ -154,7 +154,7 @@ export function Footer() {
               discussed before making any decision about whether to acquire the
               financial product. Please refer to{" "}
               <Link
-                href="/PDF/Financial-Services-Guide-July-2026.pdf"
+                href="/PDF/SuperGuardian - Financial Service Guide (FSG) - December 2026.pdf"
                 className="hover:text-brand-orange transition-colors"
                 target="_blank"
                 rel="noopener noreferrer"

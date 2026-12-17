@@ -21,7 +21,7 @@ const engagementForms: FormItem[] = [
   },
   {
     label: "Financial Services Guide (FSG)",
-    file: "Financial-Services-Guide-July-2026.pdf",
+    file: "Financial-Services-Guide-December-2026.pdf",
   },
 ];
 
